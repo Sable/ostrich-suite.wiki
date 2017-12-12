@@ -1,4 +1,4 @@
-## Modified Benchmarks
+## Modified Input
 
 bfs (Input -> Output)
 
